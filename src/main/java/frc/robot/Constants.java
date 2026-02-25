@@ -16,4 +16,17 @@ public final class Constants {
   public static class OperatorConstants {
     public static final int kDriverControllerPort = 0;
   }
+
+  public static class VisionConstants {
+    // DIO port on roboRIO for Swyft Ranger PWM signal
+    public static final int kRangerDioPort = 0;
+
+    // Distance threshold for ball detection (meters)
+    // When distance reads below this, a ball is present
+    public static final double kBallDetectionThreshold = 0.15;
+
+    // Scale factor to convert duty cycle (0-1) to meters
+    // Calibrate this value based on your sensor setup
+    public static final double kRangerScaleFactor = 0.3;
+  }
 }
